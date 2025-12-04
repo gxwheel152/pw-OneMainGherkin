@@ -1,0 +1,1205 @@
+[
+  {
+    "description": "  As a user\n  I want to visit the OneMain Financial Branches Page\n  So that I can see the content and navigation",
+    "elements": [
+      {
+        "description": "",
+        "id": "onemain-financial-branches-page;verify-that-the-branches-page-loads-with-correct-branding-and-titles",
+        "keyword": "Scenario",
+        "line": 7,
+        "name": "Verify that the Branches page loads with correct branding and titles",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2806317200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 8,
+            "name": "I navigate to the OneMain Financial homepage",
+            "match": {
+              "location": "steps\\common.steps.ts:35"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2515777399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "I click on the \"Branches\" link in the navigation bar",
+            "match": {
+              "location": "steps\\common.steps.ts:25"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5156308500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "I should see the OneMain Financial logo",
+            "match": {
+              "location": "steps\\common.steps.ts:44"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 155133000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "the logo should link to the homepage",
+            "match": {
+              "location": "steps\\common.steps.ts:49"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 8954399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "I should see the text \"branches\" in the URL",
+            "match": {
+              "location": "steps\\common.steps.ts:55"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4699499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "I should see the hero section with the \"Branches\" heading and the \"Find one of our 1,300 nationwide branches near you\" subheading",
+            "match": {
+              "location": "steps\\common.steps.ts:61"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 62429800
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 912573700
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "onemain-financial-branches-page;verify-navigation-bar-on-the-branches-page-has-all-required-links",
+        "keyword": "Scenario",
+        "line": 15,
+        "name": "Verify navigation bar on the Branches page has all required links",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2885938299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 16,
+            "name": "I navigate to the OneMain Financial homepage",
+            "match": {
+              "location": "steps\\common.steps.ts:35"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1812580700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 17,
+            "name": "I click on the \"Branches\" link in the navigation bar",
+            "match": {
+              "location": "steps\\common.steps.ts:25"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1439169799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 18,
+            "name": "I should see the NavBar with 4 links",
+            "match": {
+              "location": "steps\\common.steps.ts:69"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 385819199
+            }
+          },
+          {
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "linkText",
+                      "href"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Personal Loans",
+                      "/personal-loans"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Credit Cards",
+                      "/credit-cards"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Branches",
+                      "/branches"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Resources",
+                      "/resources"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "And ",
+            "line": 19,
+            "name": "The following NavBar links should be visible with correct hrefs",
+            "match": {
+              "location": "steps\\common.steps.ts:76"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 311093900
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 997719499
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "onemain-financial-branches-page",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "OneMain Financial Branches Page",
+    "tags": [],
+    "uri": "features\\branches-page.feature"
+  },
+  {
+    "description": "  As a user\n  I want to visit the OneMain Financial Credit Cards Page\n  So that I can see the content and navigation",
+    "elements": [
+      {
+        "description": "",
+        "id": "onemain-financial-credit-cards-page;verify-that-the-credit-card-page-loads-with-correct-branding-and-titles",
+        "keyword": "Scenario",
+        "line": 7,
+        "name": "Verify that the Credit Card page loads with correct branding and titles",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 3038003300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 8,
+            "name": "I navigate to the OneMain Financial homepage",
+            "match": {
+              "location": "steps\\common.steps.ts:35"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1640214599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "I click on the \"Credit Cards\" link in the navigation bar",
+            "match": {
+              "location": "steps\\common.steps.ts:25"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 608669900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "I should see the OneMain Financial logo",
+            "match": {
+              "location": "steps\\common.steps.ts:44"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 45367799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "the logo should link to the homepage",
+            "match": {
+              "location": "steps\\common.steps.ts:49"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7235200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "I should see the text \"credit-cards\" in the URL",
+            "match": {
+              "location": "steps\\common.steps.ts:55"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2747500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "I should see the hero section with the \"Introducing the OneMain Financial BrightWay® credit card\" heading and the \"Turn your payments into progress.\" subheading",
+            "match": {
+              "location": "steps\\common.steps.ts:61"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 75655500
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 884283400
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "onemain-financial-credit-cards-page;verify-navigation-bar-on-the-credit-cards-page-has-all-required-links",
+        "keyword": "Scenario",
+        "line": 15,
+        "name": "Verify navigation bar on the Credit Cards page has all required links",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2641085800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 16,
+            "name": "I navigate to the OneMain Financial homepage",
+            "match": {
+              "location": "steps\\common.steps.ts:35"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1836123299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 17,
+            "name": "I click on the \"Credit Cards\" link in the navigation bar",
+            "match": {
+              "location": "steps\\common.steps.ts:25"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 786797800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 18,
+            "name": "I should see the NavBar with 4 links",
+            "match": {
+              "location": "steps\\common.steps.ts:69"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 64198099
+            }
+          },
+          {
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "linkText",
+                      "href"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Personal Loans",
+                      "/personal-loans"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Credit Cards",
+                      "/credit-cards"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Branches",
+                      "/branches"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Resources",
+                      "/resources"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "And ",
+            "line": 19,
+            "name": "The following NavBar links should be visible with correct hrefs",
+            "match": {
+              "location": "steps\\common.steps.ts:76"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 102357600
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 689347099
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "onemain-financial-credit-cards-page",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "OneMain Financial Credit Cards Page",
+    "tags": [],
+    "uri": "features\\credit-cards-page.feature"
+  },
+  {
+    "description": "  As a user\n  I want to visit the OneMain Financial homepage\n  So that I can see the main content and navigation",
+    "elements": [
+      {
+        "description": "",
+        "id": "onemain-financial-homepage;verify-homepage-loads-with-correct-branding-and-title",
+        "keyword": "Scenario",
+        "line": 7,
+        "name": "Verify homepage loads with correct branding and title",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2943951200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 8,
+            "name": "I navigate to the OneMain Financial homepage",
+            "match": {
+              "location": "steps\\common.steps.ts:35"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1793748800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "I should see the OneMain Financial logo",
+            "match": {
+              "location": "steps\\common.steps.ts:44"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 61218099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "the logo should link to the homepage",
+            "match": {
+              "location": "steps\\common.steps.ts:49"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5431100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "I should see the \"Money today\" heading",
+            "match": {
+              "location": "steps\\homepage.steps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 11847799
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 945092799
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "onemain-financial-homepage;verify-navigation-bar-has-all-required-links",
+        "keyword": "Scenario",
+        "line": 13,
+        "name": "Verify navigation bar has all required links",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2585141400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 14,
+            "name": "I navigate to the OneMain Financial homepage",
+            "match": {
+              "location": "steps\\common.steps.ts:35"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2184114800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "I should see the NavBar with 4 links",
+            "match": {
+              "location": "steps\\common.steps.ts:69"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 45399199
+            }
+          },
+          {
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "linkText",
+                      "href"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Personal Loans",
+                      "/personal-loans"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Credit Cards",
+                      "/credit-cards"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Branches",
+                      "/branches"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Resources",
+                      "/resources"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "And ",
+            "line": 16,
+            "name": "The following NavBar links should be visible with correct hrefs",
+            "match": {
+              "location": "steps\\common.steps.ts:76"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 48201599
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 992695599
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "onemain-financial-homepage;verify-homepage-sub-titles-are-displayed",
+        "keyword": "Scenario",
+        "line": 23,
+        "name": "Verify homepage sub-titles are displayed",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2760644999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 24,
+            "name": "I navigate to the OneMain Financial homepage",
+            "match": {
+              "location": "steps\\common.steps.ts:35"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2100985599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 25,
+            "name": "I should see the \"Clear and easy from start to finish\" subheading",
+            "match": {
+              "location": "steps\\homepage.steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 34534299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 26,
+            "name": "I should see the \"In your corner\" subheading",
+            "match": {
+              "location": "steps\\homepage.steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 8122400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 27,
+            "name": "I should see the \"Get ahead and stay ahead\" subheading",
+            "match": {
+              "location": "steps\\homepage.steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5351099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 28,
+            "name": "I should see the \"Get the money you need to move you forward\" subheading",
+            "match": {
+              "location": "steps\\homepage.steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6083899
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 966988900
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "onemain-financial-homepage",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "OneMain Financial Homepage",
+    "tags": [],
+    "uri": "features\\homepage.feature"
+  },
+  {
+    "description": "  As a user\n  I want to visit the OneMain Financial Personal Loans Page\n  So that I can see the content and navigation",
+    "elements": [
+      {
+        "description": "",
+        "id": "onemain-financial-personal-loans-page;verify-that-the-personal-loans-page-loads-with-correct-branding-and-titles",
+        "keyword": "Scenario",
+        "line": 7,
+        "name": "Verify that the Personal Loans page loads with correct branding and titles",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2430286000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 8,
+            "name": "I navigate to the OneMain Financial homepage",
+            "match": {
+              "location": "steps\\common.steps.ts:35"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1949659500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "I click on the \"Personal Loans\" link in the navigation bar",
+            "match": {
+              "location": "steps\\common.steps.ts:25"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 888928899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "I should see the OneMain Financial logo",
+            "match": {
+              "location": "steps\\common.steps.ts:44"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 56326300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "the logo should link to the homepage",
+            "match": {
+              "location": "steps\\common.steps.ts:49"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7144599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "I should see the text \"personal-loans\" in the URL",
+            "match": {
+              "location": "steps\\common.steps.ts:55"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2085299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "I should see the hero section with the \"Personal Loans\" heading and the \"The money you need, as soon as one hour after loan closing1\" subheading",
+            "match": {
+              "location": "steps\\common.steps.ts:61"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 87214200
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 699167200
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "onemain-financial-personal-loans-page;verify-navigation-bar-links-on-the-personal-loans-page",
+        "keyword": "Scenario",
+        "line": 15,
+        "name": "Verify navigation bar links on the Personal Loans page",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2493648300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 16,
+            "name": "I navigate to the OneMain Financial homepage",
+            "match": {
+              "location": "steps\\common.steps.ts:35"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2128939500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 17,
+            "name": "I click on the \"Personal Loans\" link in the navigation bar",
+            "match": {
+              "location": "steps\\common.steps.ts:25"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1008180400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 18,
+            "name": "I should see the NavBar with 4 links",
+            "match": {
+              "location": "steps\\common.steps.ts:69"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 72518499
+            }
+          },
+          {
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "linkText",
+                      "href"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Personal Loans",
+                      "/personal-loans"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Credit Cards",
+                      "/credit-cards"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Branches",
+                      "/branches"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Resources",
+                      "/resources"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "And ",
+            "line": 19,
+            "name": "The following NavBar links should be visible with correct hrefs",
+            "match": {
+              "location": "steps\\common.steps.ts:76"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 85577199
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 738844799
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "onemain-financial-personal-loans-page",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "OneMain Financial Personal Loans Page",
+    "tags": [],
+    "uri": "features\\personal-loans-page.feature"
+  },
+  {
+    "description": "  As a user\n  I want to visit the OneMain Financial Resources Page\n  So that I can see the content and navigation",
+    "elements": [
+      {
+        "description": "",
+        "id": "onemain-financial-resources-page;verify-that-the-resources-page-loads-with-correct-branding-and-titles",
+        "keyword": "Scenario",
+        "line": 7,
+        "name": "Verify that the Resources page loads with correct branding and titles",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 3109315099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 8,
+            "name": "I navigate to the OneMain Financial homepage",
+            "match": {
+              "location": "steps\\common.steps.ts:35"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2363588099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 9,
+            "name": "I click on the \"Resources\" link in the navigation bar",
+            "match": {
+              "location": "steps\\common.steps.ts:25"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1110231700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "I should see the OneMain Financial logo",
+            "match": {
+              "location": "steps\\common.steps.ts:44"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 36110700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 11,
+            "name": "the logo should link to the homepage",
+            "match": {
+              "location": "steps\\common.steps.ts:49"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9613400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "I should see the text \"resources\" in the URL",
+            "match": {
+              "location": "steps\\common.steps.ts:55"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3531099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "I should see the hero section with the \"Educational Resources\" heading and the \"Personal finance made easy\" subheading",
+            "match": {
+              "location": "steps\\common.steps.ts:61"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 112559899
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 724324999
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "onemain-financial-resources-page;verify-navigation-bar-on-the-resources-page-has-all-required-links",
+        "keyword": "Scenario",
+        "line": 15,
+        "name": "Verify navigation bar on the Resources page has all required links",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2866020100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 16,
+            "name": "I navigate to the OneMain Financial homepage",
+            "match": {
+              "location": "steps\\common.steps.ts:35"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2345514100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 17,
+            "name": "I click on the \"Resources\" link in the navigation bar",
+            "match": {
+              "location": "steps\\common.steps.ts:25"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 778465299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 18,
+            "name": "I should see the NavBar with 4 links",
+            "match": {
+              "location": "steps\\common.steps.ts:69"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 25007099
+            }
+          },
+          {
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "linkText",
+                      "href"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Personal Loans",
+                      "/personal-loans"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Credit Cards",
+                      "/credit-cards"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Branches",
+                      "/branches"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Resources",
+                      "/resources"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "And ",
+            "line": 19,
+            "name": "The following NavBar links should be visible with correct hrefs",
+            "match": {
+              "location": "steps\\common.steps.ts:76"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 70800499
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 684872900
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "onemain-financial-resources-page",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "OneMain Financial Resources Page",
+    "tags": [],
+    "uri": "features\\resources-page.feature"
+  }
+]

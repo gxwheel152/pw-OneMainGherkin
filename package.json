@@ -1,0 +1,29 @@
+{
+  "name": "pw-onemain",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test --reporter=html",
+    "show-report": "playwright show-report",
+    "test:report": "playwright test --reporter=html && playwright show-report",
+    "test:cucumber": "cucumber-js features\\**\\*.feature --require-module ts-node/register --require steps\\**\\*.ts --format progress-bar --format json:gherkin-report/cucumber-report.json",
+    "test:cucumber:single": "cucumber-js --require-module ts-node/register --require steps\\**\\*.ts --format progress-bar --format json:gherkin-report/cucumber-report.json",
+    "generate-cucumber-report": "ts-node generate-report.ts",
+    "show-cucumber-report": "npx http-server gherkin-report/html -p 8080 -o /index.html",
+    "test:cucumber:report": "npm run test:cucumber && npm run generate-cucumber-report && npm run show-cucumber-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@playwright/test": "^1.57.0"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.2.0",
+    "@cucumber/pretty-formatter": "^2.4.1",
+    "http-server": "^14.1.1",
+    "multiple-cucumber-html-reporter": "^3.9.3",
+    "ts-node": "^10.9.2"
+  }
+}
